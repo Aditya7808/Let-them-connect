@@ -1,0 +1,56 @@
+# Backend Dependencies
+# Invite Automator - PDF/CSV Parser Service
+
+# Core Framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# PDF Parsing
+pdfplumber==0.10.4
+PyMuPDF==1.23.22
+pypdf==4.0.2
+
+# Data Processing
+pandas==2.2.0
+openpyxl==3.1.2
+
+# AI/ML for intelligent extraction
+openai==1.12.0
+
+# Validation
+pydantic==2.6.1
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# Database
+sqlalchemy==2.0.25
+aiosqlite==0.19.0
+alembic==1.13.1
+
+# Queue & Scheduler
+celery==5.3.6
+redis==5.0.1
+celery-redbeat==2.2.0
+flower==2.0.1
+
+# Browser Automation
+playwright==1.41.2
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.26.0
+tenacity==8.2.3
+fake-useragent==1.4.0
+
+# Testing
+pytest==8.0.1
+pytest-asyncio==0.23.4
+pytest-playwright==0.4.4
+
+# CORS
+starlette==0.36.3
+
+
